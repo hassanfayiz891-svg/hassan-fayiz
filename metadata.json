@@ -1,0 +1,6 @@
+{
+  "name": "حفزني اليوم",
+  "description": "منصة تحفيزية تفاعلية مخصصة تمنحك طاقة إيجابية يومية من خلال فيديوهات ورسائل ملهمة وتحديات عملية، تحت شعار 'مع الفائز أنت فائز'.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
